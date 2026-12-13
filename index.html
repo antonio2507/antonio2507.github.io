@@ -5,19 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Página principal del proyecto">
     <meta name="author" content="Antonio">
-    <meta name="keywords" content="página principal, html, restaurante, videojuegos retro, arcade">
+    <meta name="keywords" content="página principal, html, restaurante">
     <link rel="icon" type="image/png" href="img/favicon.ico">
-
+    
     <!-- Precarga de fuentes e iconos -->
     <link rel="preload" href="img/windowButton.svg" as="image" type="image/svg+xml">
     <link rel="preload" href="fonts/MSW98UI_regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
     <link rel="preload" href="fonts/MSW98UI_bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-
-    <!-- Google Fonts: tipografía pixel para el estilo arcade -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-
+    
     <!-- Hoja de estilos -->
     <link rel="stylesheet" href="estilos.css">
     <title>Página principal</title>
@@ -28,7 +23,6 @@
     <header class="banner">
         <span class="banner-proyecto">Proyecto</span>
         <span class="banner-nombre">Antonio</span>
-        <span class="banner-sub">★ PRESS START ★</span>
     </header>
 
     <!-- BARRA DE NAVEGACIÓN -->
@@ -42,13 +36,6 @@
         </div>
     </nav>
 
-    <!-- CINTA DE TEXTO RETRO (animada con CSS) -->
-    <div class="outsetBox ticker" aria-hidden="true">
-        <div class="insetBox">
-            <p class="ticker-texto">★ SUPER MARIO BROS ★ PAC-MAN ★ TETRIS ★ THE LEGEND OF ZELDA ★ SONIC THE HEDGEHOG ★ SPACE INVADERS ★ DONKEY KONG ★ STREET FIGHTER II ★ METROID ★ GAME BOY ★ NES ★ SEGA MEGA DRIVE ★ INSERT COIN TO CONTINUE ★</p>
-        </div>
-    </div>
-
     <!-- CONTENIDO PRINCIPAL EN 3 COLUMNAS -->
     <main>
         <!-- COLUMNA CENTRAL (PRINCIPAL) -->
@@ -60,46 +47,11 @@
                     <hr>
                     <p>Bienvenido al portal principal de mis prácticas de Lenguajes de Marcas.</p>
                     <p>Usa los botones de la barra superior para navegar entre las distintas secciones del proyecto:</p>
-
-                    <!-- Pac-Man y fantasmas corriendo (solo CSS) -->
-                    <div class="pista" aria-hidden="true">
-                        <span class="pacman"></span>
-                        <span class="fantasma fantasma-rojo"></span>
-                        <span class="fantasma fantasma-rosa"></span>
-                        <span class="fantasma fantasma-cian"></span>
-                    </div>
-
-                    <h3>Selecciona nivel</h3>
-                    <ul class="niveles">
-                        <li><a href="restaurante/index.html"><span class="etiqueta-nivel">NIVEL 1</span>Restaurante</a>: Carta, platos y diseño web.</li>
-                        <li><a href="horario/index.html"><span class="etiqueta-nivel">NIVEL 2</span>Horario</a>: Tablas con el horario de clases.</li>
-                        <li><a href="formularios/index.html"><span class="etiqueta-nivel">NIVEL 3</span>Formularios</a>: Ejemplos de campos y validación.</li>
+                    <ul>
+                        <li><a href="restaurante/index.html">Restaurante</a>: Carta, platos y diseño web.</li>
+                        <li><a href="horario/index.html">Horario</a>: Tablas con el horario de clases.</li>
+                        <li><a href="formularios/index.html">Formularios</a>: Ejemplos de campos y validación.</li>
                     </ul>
-
-                    <hr>
-                    <h3>Colección retro</h3>
-                    <div class="cartuchos">
-                        <div class="cartucho" title="Super Mario Bros"><span class="cart-etiqueta cart-mario">SUPER<br>MARIO</span></div>
-                        <div class="cartucho" title="The Legend of Zelda"><span class="cart-etiqueta cart-zelda">ZELDA</span></div>
-                        <div class="cartucho" title="Sonic the Hedgehog"><span class="cart-etiqueta cart-sonic">SONIC</span></div>
-                        <div class="cartucho" title="Tetris"><span class="cart-etiqueta cart-tetris">TETRIS</span></div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="outsetBox arcade">
-                <h2>Invaders.exe</h2>
-                <div class="insetBox crt">
-                    <div class="pantalla" aria-hidden="true">
-                        <span class="hud">1UP 004200</span>
-                        <div class="invasores">
-                            <span class="invasor"></span>
-                            <span class="invasor"></span>
-                            <span class="invasor"></span>
-                            <span class="invasor"></span>
-                        </div>
-                        <div class="nave"><span class="laser"></span></div>
-                    </div>
                 </div>
             </div>
         </aside>
@@ -114,26 +66,7 @@
                     <p>Asignatura: <span class="lm">Lenguajes de Marcas</span></p>
                     <hr>
                     <h3>Notas</h3>
-                    <p>Web maquetada con estética Windows 98 y mucho cariño retro.</p>
-                </div>
-            </div>
-
-            <div class="outsetBox arcade">
-                <h2>Jugador 1</h2>
-                <div class="insetBox">
-                    <p class="etiqueta-barra pixel">VIDAS</p>
-                    <div class="vidas" aria-label="3 vidas">
-                        <span class="corazon"></span>
-                        <span class="corazon"></span>
-                        <span class="corazon"></span>
-                    </div>
-                    <p class="etiqueta-barra pixel">HP</p>
-                    <div class="barra"><div class="barra-relleno relleno-hp"></div></div>
-                    <p class="etiqueta-barra pixel">XP</p>
-                    <div class="barra"><div class="barra-relleno relleno-xp"></div></div>
-                    <p class="etiqueta-barra pixel">MP</p>
-                    <div class="barra"><div class="barra-relleno relleno-mp"></div></div>
-                    <p class="marcador pixel">SCORE<br><br>000100</p>
+                    <p>Web maquetada con estética Windows 98.</p>
                 </div>
             </div>
         </aside>
@@ -149,31 +82,12 @@
 - Validar formularios</textarea>
                 </div>
             </div>
-
-            <div class="outsetBox arcade">
-                <h2>Records</h2>
-                <div class="insetBox crt">
-                    <table class="records">
-                        <caption>TOP 5 ARCADE</caption>
-                        <thead>
-                            <tr><th>#</th><th>Jugador</th><th>Puntos</th></tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>1</td><td>ANT</td><td>999999</td></tr>
-                            <tr><td>2</td><td>PAC</td><td>333360</td></tr>
-                            <tr><td>3</td><td>MAR</td><td>187500</td></tr>
-                            <tr><td>4</td><td>SON</td><td>098200</td></tr>
-                            <tr><td>5</td><td>LNK</td><td>054300</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
         </aside>
     </main>
 
     <!-- PIE DE PÁGINA -->
     <footer>
-        <p>© 2026 - Antonio · <span class="parpadeo">CRÉDITOS: 99</span></p>
+        <p>© 2026 - Antonio</p>
     </footer>
 
 </body>
