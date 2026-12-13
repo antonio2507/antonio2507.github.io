@@ -1,0 +1,414 @@
+/* ==========================================================
+   ESTILOS DEL RESTAURANTE "SABOR CASERO"
+   Fichero común a todas las páginas de la carpeta restaurante
+   ========================================================== */
+
+/* ---------- 1. RESETEO DE ESTILOS ---------- */
+
+/* Quita márgenes y rellenos por defecto y hace que el ancho incluya padding y borde */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Tamaño base de la tipografía (1rem = 16px) */
+html {
+  font-size: 100%;
+}
+
+/* Las imágenes nunca se salen de su contenedor */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Une los bordes de las celdas de las tablas */
+table {
+  border-collapse: collapse;
+}
+
+/* Los campos de formulario heredan la tipografía de la página */
+input, select, textarea, button {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* ---------- 2. PALETA DE COLORES (HEXADECIMAL, RGB y OKLCH) ---------- */
+
+/* Colores comunes a todas las páginas del restaurante */
+:root {
+  /* Hexadecimal: rojo del logo, para cabecera, pie y títulos */
+  --color-rojo: #d93211;
+  /* Hexadecimal: marrón oscuro para el texto */
+  --color-texto: #3b2418;
+  /* RGB: crema del fondo de la página (igual que el logo) */
+  --color-crema: rgb(255, 239, 220);
+  /* RGB: fila par de las tablas */
+  --color-fila-par: rgb(250, 215, 180);
+  /* OKLCH: mostaza para bordes y detalles */
+  --color-mostaza: oklch(0.8 0.14 85);
+  /* OKLCH: verde para enlaces y detalles */
+  --color-verde: oklch(0.45 0.1 145);
+  /* OKLCH: color de la fila al pasar el ratón */
+  --color-hover: oklch(0.92 0.08 90);
+}
+
+/* ---------- 3. ESTILOS BASE ---------- */
+
+/* Fondo, color y tipografía general (Google Fonts: Nunito) */
+body {
+  font-family: "Nunito", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-texto);
+  background-color: var(--color-crema);
+}
+
+/* Títulos con la fuente Caveat de Google Fonts */
+h1, h2, h3, h4 {
+  font-family: "Caveat", cursive;
+  line-height: 1.2;
+  color: var(--color-rojo);
+}
+
+/* Título principal de cada página, centrado */
+h1 {
+  font-size: 3rem;
+  text-align: center;
+}
+
+/* Títulos de sección */
+h2 {
+  font-size: 2.2rem;
+  margin: 1em 0 0.5em;
+}
+
+/* Título de la zona de descarga */
+h4 {
+  font-size: 1.6rem;
+}
+
+/* Separación entre párrafos */
+p {
+  margin-bottom: 1em;
+}
+
+/* Enlaces de contenido en verde */
+a {
+  color: var(--color-verde);
+}
+
+/* Enlaces de contenido al pasar el ratón */
+a:hover {
+  color: var(--color-rojo);
+}
+
+/* ---------- 4. MODELO DE CAJAS: header, nav, main y footer ---------- */
+
+/* Cabecera: padding, border y margin; contenido centrado */
+header {
+  padding: 1.5rem 1rem;
+  border: 0.25rem solid var(--color-rojo);
+  margin: 1rem auto;
+  max-width: 60rem;
+  background-color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+/* Navegación: padding, border y margin */
+nav {
+  padding: 0.75rem 1rem;
+  border: 0.125rem solid var(--color-mostaza);
+  margin: 1rem auto;
+  max-width: 60rem;
+  background-color: var(--color-rojo);
+}
+
+/* Contenido principal: padding, border y margin; centrado con margin auto */
+main {
+  padding: 2rem 1.5rem;
+  border: 0.125rem solid var(--color-mostaza);
+  margin: 1rem auto;
+  max-width: 60rem;
+  background-color: rgb(255, 255, 255);
+}
+
+/* Pie de página: padding, border y margin; texto centrado */
+footer {
+  padding: 1.25rem;
+  border: 0.25rem solid var(--color-rojo);
+  margin: 1rem auto;
+  max-width: 60rem;
+  background-color: var(--color-rojo);
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+/* Enlaces del pie en blanco */
+footer a {
+  color: rgb(255, 255, 255);
+}
+
+/* Enlaces del pie al pasar el ratón: naranja claro que se distingue del fondo rojo */
+footer a:hover {
+  color: oklch(0.88 0.13 70);
+}
+
+/* ---------- 5. CLASES E ID ---------- */
+
+/* Logo de la cabecera de la portada, centrado con margin auto */
+.logo-cabecera {
+  width: 14rem;
+  margin: 0 auto;
+}
+
+/* Id único: sección de la carta de la portada con borde lateral */
+#carta {
+  border-left: 0.5rem solid var(--color-mostaza);
+  padding-left: 1.5rem;
+}
+
+/* Clase para centrar el texto de un bloque */
+.centrado {
+  text-align: center;
+}
+
+/* Texto del tiempo de preparación de las recetas */
+.tiempo {
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.5em 1em;
+  border-radius: 2em;
+  background-color: var(--color-hover);
+  width: fit-content;
+}
+
+/* Zona de descarga del PDF de cada receta, centrada */
+.descarga {
+  margin-top: 2rem;
+  padding: 1rem;
+  border: 0.125rem dashed var(--color-mostaza);
+  text-align: center;
+}
+
+/* ---------- 6. MENÚ DE NAVEGACIÓN ---------- */
+
+/* Lista del menú en horizontal, centrada con flexbox y sin viñetas */
+.menu {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+/* Quita el cuadrado de la lista dentro del menú */
+.menu li {
+  margin-bottom: 0;
+}
+
+/* Enlaces del menú SIN subrayado */
+nav a {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.4em 0.9em;
+  border-radius: 2em;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+}
+
+/* Enlace del menú al pasar el ratón */
+nav a:hover {
+  background-color: var(--color-mostaza);
+  color: var(--color-texto);
+}
+
+/* Enlace de la página actual */
+nav a.activo {
+  background-color: rgb(255, 255, 255);
+  color: var(--color-rojo);
+}
+
+/* ---------- 7. LISTAS NO ORDENADAS CON CUADRADO ---------- */
+
+/* Las listas no ordenadas usan un cuadrado en lugar del círculo */
+ul {
+  list-style-type: square;
+  padding-left: 1.5rem;
+}
+
+/* Color de la marca de cada elemento de lista */
+li::marker {
+  color: var(--color-rojo);
+}
+
+/* Separación entre elementos de lista */
+li {
+  margin-bottom: 0.5em;
+}
+
+/* Enlaces de la carta SIN subrayado */
+#carta a {
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* ---------- 8. RECETAS ---------- */
+
+/* Foto y texto de la receta en dos columnas que se ajustan */
+.receta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+/* Foto de la receta */
+.foto-receta {
+  width: 100%;
+  max-width: 24rem;
+  border: 0.25rem solid var(--color-mostaza);
+  border-radius: 1rem;
+}
+
+/* Texto de la receta */
+.receta article {
+  flex: 1 1 20rem;
+}
+
+/* ---------- 9. TABLA DEL HORARIO ---------- */
+
+/* Tabla centrada con ancho máximo */
+.tabla {
+  width: 100%;
+  max-width: 36rem;
+  margin: 1.5rem auto;
+  border: 0.125rem solid var(--color-rojo);
+}
+
+/* Título de la tabla */
+.tabla caption {
+  font-family: "Caveat", cursive;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-rojo);
+  padding-bottom: 0.3em;
+}
+
+/* Celdas de cabecera y de datos, con el texto centrado */
+.tabla th, .tabla td {
+  padding: 0.75em 1em;
+  border: 0.0625rem solid var(--color-mostaza);
+  text-align: center;
+}
+
+/* Cabecera de la tabla */
+.tabla thead th {
+  background-color: var(--color-rojo);
+  color: rgb(255, 255, 255);
+}
+
+/* Filas IMPARES del cuerpo de la tabla */
+.tabla tbody tr:nth-child(odd) {
+  background-color: rgb(255, 255, 255);
+}
+
+/* Filas PARES del cuerpo de la tabla, con distinto color */
+.tabla tbody tr:nth-child(even) {
+  background-color: var(--color-fila-par);
+}
+
+/* Efecto HOVER en las filas del cuerpo */
+.tabla tbody tr:hover {
+  background-color: var(--color-hover);
+}
+
+/* Pie de la tabla */
+.tabla tfoot th {
+  background-color: var(--color-verde);
+  color: rgb(255, 255, 255);
+}
+
+/* ---------- 10. FORMULARIOS ---------- */
+
+/* Formulario en columna, centrado y con separación entre campos */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 34rem;
+  margin: 0 auto;
+}
+
+/* Etiquetas en negrita */
+.formulario label {
+  font-weight: 700;
+}
+
+/* Campos de texto, correo, teléfono, número, fecha, hora, selector y área de texto */
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="tel"],
+.formulario input[type="number"],
+.formulario input[type="date"],
+.formulario input[type="time"],
+.formulario select,
+.formulario textarea {
+  width: 100%;
+  padding: 0.6em 0.8em;
+  border: 0.125rem solid var(--color-mostaza);
+  border-radius: 0.5em;
+  background-color: rgb(255, 250, 244);
+}
+
+/* Campo activo (seleccionado) */
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+  outline: none;
+  border-color: var(--color-rojo);
+  background-color: var(--color-hover);
+}
+
+/* El área de texto no se puede redimensionar */
+.formulario textarea {
+  resize: vertical;
+}
+
+/* Botón de enviar centrado */
+.formulario input[type="submit"] {
+  align-self: center;
+  padding: 0.7em 2em;
+  border: none;
+  border-radius: 2em;
+  background-color: var(--color-rojo);
+  color: rgb(255, 255, 255);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Botón de enviar al pasar el ratón */
+.formulario input[type="submit"]:hover {
+  background-color: var(--color-verde);
+}
+
+/* ---------- 11. ADAPTACIÓN A MÓVILES ---------- */
+
+/* Reglas para pantallas pequeñas */
+@media (max-width: 40em) {
+  /* Reduce el título principal en móvil */
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  /* Reduce el relleno del contenido en móvil */
+  main {
+    padding: 1rem;
+  }
+}

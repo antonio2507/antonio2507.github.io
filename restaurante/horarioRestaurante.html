@@ -7,6 +7,13 @@
     <meta name="author" content="Antonio">
     <meta name="keywords" content="html, restaurante, comida, recetas, horario">
     <link rel="icon" type="image/png" href="img/logo.png">
+    <!-- Google Fonts: tipografías (Caveat y Nunito) e iconos (Material Symbols) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <!-- Hoja de estilos independiente -->
+    <link rel="stylesheet" href="estilos.css">
     <title>Horario del Restaurante</title>
 </head>
 <body>
@@ -16,12 +23,24 @@
 </header>
 
 <nav>
-
+    <ul class="menu">
+        <li><a href="index.html"><span class="material-symbols-outlined">home</span>Inicio</a></li>
+        <li><a href="horarioRestaurante.html" class="activo"><span class="material-symbols-outlined">schedule</span>Nuestro horario</a></li>
+        <li><a href="formularioReserva.html"><span class="material-symbols-outlined">event_available</span>Reservas</a></li>
+        <li><a href="formularioContacto.html"><span class="material-symbols-outlined">mail</span>Contacta con nosotros</a></li>
+        <li><a href="formularioResena.html"><span class="material-symbols-outlined">star</span>Déjenos una reseña</a></li>
+    </ul>
 </nav>
+
 <main>
-    <table border = 2>
+    <table class="tabla">
+        <caption>Horario de Sabor Casero</caption>
         <thead>
-            <caption><b>Horario de Sabor Casero</b></caption>
+            <tr>
+                <th>Día</th>
+                <th>Comidas</th>
+                <th>Cenas</th>
+            </tr>
         </thead>
         <tbody>
             <tr>
@@ -66,12 +85,10 @@
             </tr>
         </tfoot>
     </table>
-    <br>
 </main>
 
 <footer>
-    <br>
-    <a href="index.html">Volver a la página anterior</a>
+    <a href="index.html"><span class="material-symbols-outlined">arrow_back</span> Volver a la página anterior</a>
     © 2026
 </footer>
 </body>
