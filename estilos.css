@@ -172,7 +172,12 @@ textarea {
     line-height: 1;
     margin: 0.0625rem;
 }
+<<<<<<< HEAD
 /*====================BUTTONS====================*/
+=======
+
+/* Colocar botones*/
+>>>>>>> 5e66701c6bd679e71a1279549888ff5f014276d9
 button {all: unset;}
 .button, button {
     font-size: 1rem;
@@ -198,8 +203,14 @@ button {all: unset;}
     border-top-color: #666;
     border-left-color: #666;
 }
+<<<<<<< HEAD
 /*====================RESPONSIVE====================*/
 @media (min-width: calc(1001px + 3rem)) {aside.mid p {text-align: justify;}}
+=======
+
+/* RESPONSIVE */
+@media (min-width: calc(1001px + 3rem)) {.layoutColumn.mid p {text-align: justify;}}
+>>>>>>> 5e66701c6bd679e71a1279549888ff5f014276d9
 @media (max-width: 768px) {
     html {font-size: clamp(16px, 5vw, 24px);}
     main {flex-direction: column;}
@@ -209,11 +220,20 @@ button {all: unset;}
         padding: 1rem;
         gap:0.5rem;
     }
+<<<<<<< HEAD
     aside.mid {order: 1;}
     aside.left {order: 2;}
     aside.right {order: 3;}
 }
 /*====================SCROLLBARS====================*/
+=======
+    .layoutColumn.mid {order: 1;}
+    .layoutColumn.left {order: 2;}
+    .layoutColumn.right {order: 3;}
+}
+
+/* SCROLLBAR */
+>>>>>>> 5e66701c6bd679e71a1279549888ff5f014276d9
 ::-webkit-scrollbar {width: 1rem;}
 ::-webkit-scrollbar-track {
     background: #eee;
@@ -246,6 +266,7 @@ button {all: unset;}
     background-repeat: no-repeat;
 }
 
+<<<<<<< HEAD
 /*====================RETRO ARCADE====================*/
 /* Fondo del escritorio con una rejilla de puntos tipo pixel */
 html, body {
@@ -720,3 +741,16 @@ html, body {
     *, *::before, *::after {animation: none !important;}
     .ticker-texto {padding-left: 0;}
 }
+=======
+/* Id */
+
+
+
+/* Clases */
+
+
+/* Pseudoclase Hover*/
+
+
+/* Decoracion de texto */
+>>>>>>> 5e66701c6bd679e71a1279549888ff5f014276d9
